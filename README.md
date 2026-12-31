@@ -77,3 +77,9 @@ published distribution of K(p) over all primes p ≤ 10^6 was found in
 these searches; that is a search result, not proof of priority. The
 least-prime values implied here (e.g. first K ≥ 13 at p = 52163) are
 consistent with the known A060427 frontier and are not claimed as new.
+Reviewer correction (31 Dec 2026): K(p) − 1 counts the trivial interval
+{1} (since 0! = 1!) and OEIS A060427 does not, so e.g. K ≥ 11 already
+appears at p = 3011 whereas a(10) = 27901; excluding {1}, this census
+reproduces a(2) to a(12) exactly. The FNV-1a initial value used in the
+code is missing a digit (the standard value is 14695981039346656037);
+this does not affect the results, but the hash is not standard FNV-1a.
